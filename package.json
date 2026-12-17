@@ -1,0 +1,11 @@
+{
+  "name": "vpn-meter",
+  "version": "0.3.1",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "powershell.exe -NoProfile -STA -File ./app.ps1",
+    "build": "powershell.exe -NoProfile -File ./build.ps1",
+    "test": "node --test && powershell.exe -NoProfile -File ./measure.test.ps1 && powershell.exe -NoProfile -STA -File ./app.ps1 -SelfTest"
+  }
+}

@@ -1,0 +1,7 @@
+results/
+.env*
+*.log
+*.ovpn
+*.conf
+node_modules/
+dist/
